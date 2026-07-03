@@ -1,0 +1,16 @@
+# Generated outputs (recreated by running churn_prediction.py)
+plots/
+outputs/
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
